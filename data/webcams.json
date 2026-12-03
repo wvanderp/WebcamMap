@@ -43690,7 +43690,7 @@
     "address": {
       "city": "Saulcy-sur-Meurthe",
       "county": "Vosges",
-      "state": "Grand Est",
+      "state": "Great East",
       "country": "France"
     },
     "osmTags": {
@@ -49073,7 +49073,7 @@
     "address": {
       "city": "Haybes",
       "county": "Ardennes",
-      "state": "Grand Est",
+      "state": "Great East",
       "country": "France"
     },
     "osmTags": {
@@ -142406,17 +142406,20 @@
   {
     "lat": 45.7967531,
     "lon": 24.1509154,
+    "direction": 158,
     "osmID": 10895588210,
-    "user": "Elian D",
+    "user": "TheFatScarecrow",
     "osmType": "node",
-    "lastChanged": 1684051365000,
+    "lastChanged": 1796196562000,
     "address": {
       "city": "Sibiu",
       "county": "Sibiu",
       "country": "Romania"
     },
     "osmTags": {
+      "camera:direction": "158",
       "camera:mount": "building",
+      "camera:type": "fixed",
       "contact:webcam": "https://www.sibiu.ro/webcamfeeds/webcam6.jpg",
       "man_made": "surveillance",
       "name": "Camera 1",
@@ -142430,17 +142433,20 @@
   {
     "lat": 45.79681,
     "lon": 24.1510877,
+    "direction": 121,
     "osmID": 10895588211,
-    "user": "Elian D",
+    "user": "TheFatScarecrow",
     "osmType": "node",
-    "lastChanged": 1684051365000,
+    "lastChanged": 1796196561000,
     "address": {
       "city": "Sibiu",
       "county": "Sibiu",
       "country": "Romania"
     },
     "osmTags": {
+      "camera:direction": "121",
       "camera:mount": "building",
+      "camera:type": "fixed",
       "contact:webcam": "https://www.sibiu.ro/webcamfeeds/webcam1.jpg",
       "man_made": "surveillance",
       "name": "Camera 2",
@@ -142454,17 +142460,20 @@
   {
     "lat": 45.7967478,
     "lon": 24.1526244,
+    "direction": 240,
     "osmID": 10895588212,
-    "user": "Elian D",
+    "user": "TheFatScarecrow",
     "osmType": "node",
-    "lastChanged": 1684051365000,
+    "lastChanged": 1796196563000,
     "address": {
       "city": "Sibiu",
       "county": "Sibiu",
       "country": "Romania"
     },
     "osmTags": {
+      "camera:direction": "240",
       "camera:mount": "building",
+      "camera:type": "fixed",
       "contact:webcam": "https://www.sibiu.ro/webcamfeeds/webcam2.jpg",
       "man_made": "surveillance",
       "name": "Camera 5",
@@ -142556,21 +142565,26 @@
   {
     "lat": 45.7623458,
     "lon": 24.1231038,
+    "direction": 215,
     "osmID": 10895588216,
-    "user": "Elian D",
+    "user": "TheFatScarecrow",
     "osmType": "node",
-    "lastChanged": 1684051365000,
+    "lastChanged": 1796196549000,
     "address": {
       "city": "Sibiu",
       "county": "Sibiu",
       "country": "Romania"
     },
     "osmTags": {
+      "camera:direction": "215",
+      "camera:mount": "pole",
+      "camera:type": "fixed",
       "contact:webcam": "https://www.sibiu.ro/webcamfeeds/webcam5.jpg",
       "man_made": "surveillance",
       "name": "Camera 7",
       "surveillance": "webcam",
       "surveillance:type": "camera",
+      "surveillance:zone": "shop",
       "website": "https://sibiu.ro/LiveOK/cam7.php"
     },
     "url": "https://www.sibiu.ro/webcamfeeds/webcam5.jpg"
@@ -161097,7 +161111,6 @@
     "address": {
       "city": "Limone sul Garda",
       "county": "Brescia",
-      "state": "Lombardy",
       "country": "Italy"
     },
     "osmTags": {
@@ -199291,7 +199304,7 @@
     "address": {
       "city": "Ranrupt",
       "county": "Bas-Rhin",
-      "state": "Grand Est",
+      "state": "Great East",
       "country": "France"
     },
     "osmTags": {
@@ -200168,7 +200181,6 @@
     "address": {
       "city": "Passo Stelvio - Stilfserjoch",
       "county": "Sondrio",
-      "state": "Lombardy",
       "country": "Italy"
     },
     "osmTags": {
@@ -200213,7 +200225,6 @@
     "address": {
       "city": "Valfurva",
       "county": "Sondrio",
-      "state": "Lombardy",
       "country": "Italy"
     },
     "osmTags": {
@@ -207982,8 +207993,8 @@
     "osmType": "node",
     "lastChanged": 1737578204000,
     "address": {
-      "city": "Bayrischzell",
-      "county": "Landkreis Miesbach",
+      "city": "Oberaudorf",
+      "county": "Landkreis Rosenheim",
       "state": "Bavaria",
       "country": "Germany"
     },
@@ -211555,6 +211566,7 @@
     "address": {
       "city": "Ercsi",
       "county": "Fejér",
+      "state": "Transdanubia",
       "country": "Hungary"
     },
     "osmTags": {
@@ -212116,6 +212128,7 @@
     "address": {
       "city": "Martonvásár",
       "county": "Fejér",
+      "state": "Transdanubia",
       "country": "Hungary"
     },
     "osmTags": {
@@ -230857,6 +230870,30 @@
     "url": "https://luft.tirol.gv.at/imst_a12.jpg"
   },
   {
+    "lat": 50.774876,
+    "lon": 15.753904,
+    "direction": 100,
+    "osmID": 12893327625,
+    "user": "sskwarek",
+    "osmType": "node",
+    "lastChanged": 1796225934000,
+    "address": {
+      "city": "Karpacz",
+      "county": "Karkonosze County",
+      "state": "Lower Silesian Voivodeship",
+      "country": "Poland"
+    },
+    "osmTags": {
+      "camera:direction": "100",
+      "camera:type": "fixed",
+      "contact:webcam": "https://karpacz-deptak.webcamera.pl/",
+      "man_made": "surveillance",
+      "surveillance": "public",
+      "surveillance:type": "camera"
+    },
+    "url": "https://karpacz-deptak.webcamera.pl/"
+  },
+  {
     "lat": 47.6883879,
     "lon": -122.1816138,
     "osmID": 12900521268,
@@ -237114,6 +237151,30 @@
     "url": "https://www.terra-hd.de/hildesheim-lilie/"
   },
   {
+    "lat": 50.774954,
+    "lon": 15.75478,
+    "direction": 285,
+    "osmID": 13076666272,
+    "user": "sskwarek",
+    "osmType": "node",
+    "lastChanged": 1796225934000,
+    "address": {
+      "city": "Karpacz",
+      "county": "Karkonosze County",
+      "state": "Lower Silesian Voivodeship",
+      "country": "Poland"
+    },
+    "osmTags": {
+      "camera:direction": "285",
+      "camera:type": "fixed",
+      "contact:webcam": "https://karpacz-deptak-kamera.webcamera.pl/",
+      "man_made": "surveillance",
+      "surveillance": "public",
+      "surveillance:type": "camera"
+    },
+    "url": "https://karpacz-deptak-kamera.webcamera.pl/"
+  },
+  {
     "lat": 47.2921804,
     "lon": 10.1954404,
     "direction": 10,
@@ -241667,7 +241728,6 @@
     "lastChanged": 1763330055000,
     "address": {
       "city": "Žilina",
-      "state": "Region of Žilina",
       "country": "Slovakia"
     },
     "osmTags": {
@@ -275094,9 +275154,9 @@
     "lat": 45.4195618,
     "lon": -75.7029309,
     "osmID": 14077859875,
-    "user": "PinRPG",
+    "user": "mueschel",
     "osmType": "node",
-    "lastChanged": 1794159220000,
+    "lastChanged": 1796220429000,
     "address": {
       "city": "Ottawa",
       "state": "Ontario",
@@ -275113,7 +275173,7 @@
       "surveillance": "public",
       "surveillance:type": "camera",
       "surveillance:zone": "traffic",
-      "webpage": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
     },
     "operator": "City of Ottawa",
     "url": "https://traffic.ottawa.ca/camera?id=217"
@@ -291050,12 +291110,12 @@
     "url": "https://traffic.ottawa.ca/camera?id=173"
   },
   {
-    "lat": 27.8167192,
-    "lon": 86.7248483,
+    "lat": 27.8165982,
+    "lon": 86.7235152,
     "osmID": 14433560953,
     "user": "Claudio Salvatore Fabrizzi",
     "osmType": "node",
-    "lastChanged": 1796047661000,
+    "lastChanged": 1796224365000,
     "address": {
       "city": "Namche Bazaar",
       "county": "Solukhumbu",
@@ -291420,5 +291480,237 @@
     },
     "operator": "City of Ottawa",
     "url": "https://traffic.ottawa.ca/camera?id=334"
+  },
+  {
+    "lat": 50.7757428,
+    "lon": 15.7575274,
+    "direction": 235,
+    "osmID": 14443204318,
+    "user": "sskwarek",
+    "osmType": "node",
+    "lastChanged": 1796225934000,
+    "address": {
+      "city": "Karpacz",
+      "county": "Karkonosze County",
+      "state": "Lower Silesian Voivodeship",
+      "country": "Poland"
+    },
+    "osmTags": {
+      "camera:direction": "235",
+      "camera:type": "fixed",
+      "contact:webcam": "https://karpacz.webcamera.pl/",
+      "man_made": "surveillance",
+      "surveillance": "public",
+      "surveillance:type": "camera"
+    },
+    "url": "https://karpacz.webcamera.pl/"
+  },
+  {
+    "lat": 45.4250804,
+    "lon": -75.6874128,
+    "osmID": 14443826413,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796244044000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=37",
+      "man_made": "surveillance",
+      "name": "Mackenzie & Waller",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=37"
+  },
+  {
+    "lat": 45.3257724,
+    "lon": -75.7191771,
+    "osmID": 14443826414,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796244044000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=155",
+      "man_made": "surveillance",
+      "name": "Merivale & Slack",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=155"
+  },
+  {
+    "lat": 45.2831032,
+    "lon": -75.9121454,
+    "osmID": 14443826415,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796244044000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=127",
+      "man_made": "surveillance",
+      "name": "Hazeldean & Huntmar",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=127"
+  },
+  {
+    "lat": 45.3608091,
+    "lon": -75.7920384,
+    "osmID": 14443826416,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796244044000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=312",
+      "man_made": "surveillance",
+      "name": "Carling & Richmond",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=312"
+  },
+  {
+    "lat": 45.3556239,
+    "lon": -75.6513621,
+    "osmID": 14443826417,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796244044000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=379",
+      "man_made": "surveillance",
+      "name": "Bank & Cahill / Dazé",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=379"
+  },
+  {
+    "lat": 45.4606458,
+    "lon": -75.4877047,
+    "osmID": 14443826418,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796244044000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=77",
+      "man_made": "surveillance",
+      "name": "Innes & Tenth Line",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=77"
+  },
+  {
+    "lat": 45.4058552,
+    "lon": -75.7084609,
+    "osmID": 14443826419,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796244044000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=404",
+      "man_made": "surveillance",
+      "name": "Booth & Gladstone",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=404"
+  },
+  {
+    "lat": 45.4176494,
+    "lon": -75.67847,
+    "osmID": 14443826420,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796244044000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=339",
+      "man_made": "surveillance",
+      "name": "Highway 417 on-ramp (West) & Greenfield / Mann",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=339"
   }
 ]
