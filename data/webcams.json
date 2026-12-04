@@ -791,7 +791,6 @@
     "lastChanged": 1735783575000,
     "address": {
       "city": "Český Krumlov",
-      "state": "South Bohemian Region",
       "country": "Czech Republic"
     },
     "osmTags": {
@@ -33653,7 +33652,7 @@
     "address": {
       "city": "Le Valtin",
       "county": "Vosges",
-      "state": "Grand Est",
+      "state": "Great East",
       "country": "France"
     },
     "osmTags": {
@@ -88864,7 +88863,10 @@
       "surveillance:type": "camera",
       "surveillance:zone": "traffic"
     },
-    "url": "https://trafficnz.info/camera/299.jpg"
+    "url": "https://trafficnz.info/camera/299.jpg",
+    "lint": {
+      "unavailable": true
+    }
   },
   {
     "lat": -43.39142,
@@ -241675,7 +241677,6 @@
     "lastChanged": 1763330055000,
     "address": {
       "city": "Žilina",
-      "state": "Region of Žilina",
       "country": "Slovakia"
     },
     "osmTags": {
@@ -241701,7 +241702,6 @@
     "osmType": "node",
     "lastChanged": 1763330055000,
     "address": {
-      "state": "Region of Žilina",
       "country": "Slovakia"
     },
     "osmTags": {
@@ -241833,7 +241833,6 @@
     "lastChanged": 1763330055000,
     "address": {
       "city": "Žilina",
-      "state": "Region of Žilina",
       "country": "Slovakia"
     },
     "osmTags": {
@@ -241860,7 +241859,6 @@
     "lastChanged": 1763330055000,
     "address": {
       "city": "Žilina",
-      "state": "Region of Žilina",
       "country": "Slovakia"
     },
     "osmTags": {
@@ -276064,6 +276062,34 @@
     }
   },
   {
+    "lat": 45.4168589,
+    "lon": -75.7053839,
+    "osmID": 14090843151,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796326677000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "camera:mount": "pole",
+      "camera:type": "dome",
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=112",
+      "man_made": "surveillance",
+      "name": "Bay & Slater",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=112"
+  },
+  {
     "lat": 45.4183769,
     "lon": -75.701898,
     "osmID": 14090845730,
@@ -291712,5 +291738,444 @@
     },
     "operator": "City of Ottawa",
     "url": "https://traffic.ottawa.ca/camera?id=339"
+  },
+  {
+    "lat": 45.4616219,
+    "lon": -75.4852971,
+    "osmID": 14449305650,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796326677000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=328",
+      "man_made": "surveillance",
+      "name": "Innes 240M east of Tenth Line",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=328"
+  },
+  {
+    "lat": 45.2973036,
+    "lon": -75.8897701,
+    "osmID": 14449305651,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796326677000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=192",
+      "man_made": "surveillance",
+      "name": "Castlefrank & Hazeldean",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=192"
+  },
+  {
+    "lat": 45.3928493,
+    "lon": -75.6825968,
+    "osmID": 14449305652,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796326677000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=304",
+      "man_made": "surveillance",
+      "name": "Bank & Belmont",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=304"
+  },
+  {
+    "lat": 45.430281,
+    "lon": -75.6924274,
+    "osmID": 14449305653,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796326677000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=185",
+      "man_made": "surveillance",
+      "name": "Dalhousie & Murray",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=185"
+  },
+  {
+    "lat": 45.3770175,
+    "lon": -75.7333874,
+    "osmID": 14449305654,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796326677000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=327",
+      "man_made": "surveillance",
+      "name": "Kirkwood & Merivale",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=327"
+  },
+  {
+    "lat": 45.3286089,
+    "lon": -75.7488995,
+    "osmID": 14449305655,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796326677000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=12",
+      "man_made": "surveillance",
+      "name": "Hunt Club & Woodroffe",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=12"
+  },
+  {
+    "lat": 45.325154,
+    "lon": -75.612888,
+    "osmID": 14449305656,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796326677000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=346",
+      "man_made": "surveillance",
+      "name": "Leitrim & Kelly Farm",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=346"
+  },
+  {
+    "lat": 44.0965836,
+    "lon": -123.1663071,
+    "osmID": 14450718317,
+    "user": "Adam850",
+    "osmType": "node",
+    "lastChanged": 1796352501000,
+    "address": {
+      "county": "Lane County",
+      "state": "Oregon",
+      "country": "United States of America"
+    },
+    "osmTags": {
+      "camera:mount": "gantry",
+      "camera:type": "dome",
+      "contact:webcam": "https://tripcheck.com/RoadCams/cams/OR569%20at%20OR99_pid5124.jpg",
+      "man_made": "surveillance",
+      "name": "Camera OR569 WB @ OR99 MP6.53",
+      "ref": "5CA030",
+      "surveillance": "traffic",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic"
+    },
+    "url": "https://tripcheck.com/RoadCams/cams/OR569%20at%20OR99_pid5124.jpg"
+  },
+  {
+    "lat": 35.8831177,
+    "lon": -106.3189782,
+    "direction": 45,
+    "osmID": 14451625257,
+    "user": "MouserNerdbot",
+    "osmType": "node",
+    "lastChanged": 1796359724000,
+    "address": {
+      "city": "Los Alamos",
+      "county": "Los Alamos County",
+      "state": "New Mexico",
+      "country": "United States of America"
+    },
+    "osmTags": {
+      "camera:direction": "45",
+      "camera:mount": "street_lamp",
+      "camera:type": "dome",
+      "contact:webcam": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+      "man_made": "surveillance",
+      "surveillance": "traffic",
+      "surveillance:type": "camera",
+      "surveillance:zone": "street"
+    },
+    "url": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+    "lint": {
+      "duplicate": true
+    }
+  },
+  {
+    "lat": 35.881454,
+    "lon": -106.2990343,
+    "direction": 250,
+    "osmID": 14451625258,
+    "user": "MouserNerdbot",
+    "osmType": "node",
+    "lastChanged": 1796359724000,
+    "address": {
+      "city": "Los Alamos",
+      "county": "Los Alamos County",
+      "state": "New Mexico",
+      "country": "United States of America"
+    },
+    "osmTags": {
+      "camera:direction": "250",
+      "camera:mount": "street_lamp",
+      "camera:type": "dome",
+      "contact:webcam": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+      "man_made": "surveillance",
+      "surveillance": "traffic",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic"
+    },
+    "url": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+    "lint": {
+      "duplicate": true
+    }
+  },
+  {
+    "lat": 35.8814538,
+    "lon": -106.2990329,
+    "direction": 110,
+    "osmID": 14451625259,
+    "user": "MouserNerdbot",
+    "osmType": "node",
+    "lastChanged": 1796359724000,
+    "address": {
+      "city": "Los Alamos",
+      "county": "Los Alamos County",
+      "state": "New Mexico",
+      "country": "United States of America"
+    },
+    "osmTags": {
+      "camera:direction": "110",
+      "camera:mount": "street_lamp",
+      "camera:type": "dome",
+      "contact:webcam": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+      "man_made": "surveillance",
+      "surveillance": "traffic",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic"
+    },
+    "url": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+    "lint": {
+      "duplicate": true
+    }
+  },
+  {
+    "lat": 35.9005198,
+    "lon": -106.3032349,
+    "direction": 270,
+    "osmID": 14451625260,
+    "user": "MouserNerdbot",
+    "osmType": "node",
+    "lastChanged": 1796359724000,
+    "address": {
+      "city": "Los Alamos",
+      "county": "Los Alamos County",
+      "state": "New Mexico",
+      "country": "United States of America"
+    },
+    "osmTags": {
+      "camera:direction": "270",
+      "camera:mount": "street_lamp",
+      "camera:type": "dome",
+      "contact:webcam": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+      "man_made": "surveillance",
+      "surveillance": "traffic",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic"
+    },
+    "url": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+    "lint": {
+      "duplicate": true
+    }
+  },
+  {
+    "lat": 35.8808673,
+    "lon": -106.2794758,
+    "direction": 250,
+    "osmID": 14451625261,
+    "user": "MouserNerdbot",
+    "osmType": "node",
+    "lastChanged": 1796359724000,
+    "address": {
+      "city": "Los Alamos",
+      "county": "Los Alamos County",
+      "state": "New Mexico",
+      "country": "United States of America"
+    },
+    "osmTags": {
+      "camera:direction": "250",
+      "camera:mount": "street_lamp",
+      "camera:type": "dome",
+      "contact:webcam": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+      "man_made": "surveillance",
+      "surveillance": "traffic",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic"
+    },
+    "url": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+    "lint": {
+      "duplicate": true
+    }
+  },
+  {
+    "lat": 35.8808674,
+    "lon": -106.2794745,
+    "direction": 110,
+    "osmID": 14451625262,
+    "user": "MouserNerdbot",
+    "osmType": "node",
+    "lastChanged": 1796359724000,
+    "address": {
+      "city": "Los Alamos",
+      "county": "Los Alamos County",
+      "state": "New Mexico",
+      "country": "United States of America"
+    },
+    "osmTags": {
+      "camera:direction": "110",
+      "camera:mount": "street_lamp",
+      "camera:type": "dome",
+      "contact:webcam": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+      "man_made": "surveillance",
+      "surveillance": "traffic",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic"
+    },
+    "url": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+    "lint": {
+      "duplicate": true
+    }
+  },
+  {
+    "lat": 35.8231234,
+    "lon": -106.2213749,
+    "direction": 45,
+    "osmID": 14451625263,
+    "user": "MouserNerdbot",
+    "osmType": "node",
+    "lastChanged": 1796359724000,
+    "address": {
+      "city": "White Rock",
+      "county": "Los Alamos County",
+      "state": "New Mexico",
+      "country": "United States of America"
+    },
+    "osmTags": {
+      "camera:direction": "45",
+      "camera:mount": "street_lamp",
+      "camera:type": "dome",
+      "contact:webcam": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+      "man_made": "surveillance",
+      "surveillance": "traffic",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic"
+    },
+    "url": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+    "lint": {
+      "duplicate": true
+    }
+  },
+  {
+    "lat": 35.8289507,
+    "lon": -106.2064337,
+    "direction": 260,
+    "osmID": 14451625264,
+    "user": "MouserNerdbot",
+    "osmType": "node",
+    "lastChanged": 1796359724000,
+    "address": {
+      "city": "White Rock",
+      "county": "Los Alamos County",
+      "state": "New Mexico",
+      "country": "United States of America"
+    },
+    "osmTags": {
+      "camera:direction": "260",
+      "camera:mount": "street_lamp",
+      "camera:type": "dome",
+      "contact:webcam": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+      "man_made": "surveillance",
+      "surveillance": "traffic",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic"
+    },
+    "url": "https://www.losalamosnm.gov/Community/Alerts-current-conditions#section-3",
+    "lint": {
+      "duplicate": true
+    }
   }
 ]
