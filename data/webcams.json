@@ -39270,7 +39270,7 @@
     "address": {
       "city": "Rupt-sur-Moselle",
       "county": "Vosges",
-      "state": "Grand Est",
+      "state": "Great East",
       "country": "France"
     },
     "osmTags": {
@@ -44511,7 +44511,7 @@
     "address": {
       "city": "Sessenheim",
       "county": "Bas-Rhin",
-      "state": "Grand Est",
+      "state": "Great East",
       "country": "France"
     },
     "osmTags": {
@@ -52396,6 +52396,7 @@
     "address": {
       "city": "Körmend",
       "county": "Vas",
+      "state": "Transdanubia",
       "country": "Hungary"
     },
     "osmTags": {
@@ -63376,7 +63377,6 @@
     "address": {
       "city": "Soiano del Lago",
       "county": "Brescia",
-      "state": "Lombardy",
       "country": "Italy"
     },
     "osmTags": {
@@ -88863,10 +88863,7 @@
       "surveillance:type": "camera",
       "surveillance:zone": "traffic"
     },
-    "url": "https://trafficnz.info/camera/299.jpg",
-    "lint": {
-      "unavailable": true
-    }
+    "url": "https://trafficnz.info/camera/299.jpg"
   },
   {
     "lat": -43.39142,
@@ -117662,7 +117659,10 @@
       "surveillance:type": "camera",
       "surveillance:zone": "slope"
     },
-    "url": "https://gora.com.ua/web-camera"
+    "url": "https://gora.com.ua/web-camera",
+    "lint": {
+      "unavailable": true
+    }
   },
   {
     "lat": 48.2719166,
@@ -167531,7 +167531,6 @@
     "lastChanged": 1748599695000,
     "address": {
       "city": "Košice",
-      "state": "Region of Košice",
       "country": "Slovakia"
     },
     "osmTags": {
@@ -241885,7 +241884,6 @@
     "lastChanged": 1763330055000,
     "address": {
       "city": "Žilina",
-      "state": "Region of Žilina",
       "country": "Slovakia"
     },
     "osmTags": {
@@ -252274,7 +252272,6 @@
     "lastChanged": 1767045636000,
     "address": {
       "city": "Hulín",
-      "state": "Zlín Region",
       "country": "Czech Republic"
     },
     "osmTags": {
@@ -270163,6 +270160,7 @@
     },
     "url": "unknown",
     "lint": {
+      "unavailable": true,
       "duplicate": true,
       "invalidUrl": true
     }
