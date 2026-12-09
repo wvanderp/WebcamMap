@@ -10606,7 +10606,8 @@
     },
     "url": "https://www.youtube.com/watch?v=UK-CLqR7TZE",
     "lint": {
-      "youtube": true
+      "youtube": true,
+      "unavailable": true
     }
   },
   {
@@ -16836,7 +16837,7 @@
     "osmType": "node",
     "lastChanged": 1667584017000,
     "address": {
-      "city": "Krakow",
+      "city": "Kraków",
       "state": "Lesser Poland Voivodeship",
       "country": "Poland"
     },
@@ -67316,6 +67317,7 @@
     "address": {
       "city": "Csopak",
       "county": "Veszprém",
+      "state": "Transdanubia",
       "country": "Hungary"
     },
     "osmTags": {
@@ -68578,7 +68580,8 @@
     },
     "url": "https://www.youtube.com/watch?v=STjE9ajfSOQ",
     "lint": {
-      "youtube": true
+      "youtube": true,
+      "unavailable": true
     }
   },
   {
@@ -70086,7 +70089,10 @@
       "surveillance:zone": "traffic"
     },
     "operator": "Tallinna linn",
-    "url": "https://ristmikud.tallinn.ee/last/cam068.jpg"
+    "url": "https://ristmikud.tallinn.ee/last/cam068.jpg",
+    "lint": {
+      "unavailable": true
+    }
   },
   {
     "lat": 54.1836152,
@@ -87785,6 +87791,7 @@
     "osmType": "node",
     "lastChanged": 1661561520000,
     "address": {
+      "city": "Kaiapoi",
       "county": "Waimakariri District",
       "state": "Canterbury",
       "country": "New Zealand"
@@ -105938,7 +105945,7 @@
     "lastChanged": 1789347053000,
     "address": {
       "city": "Charlottetown",
-      "county": "Queens County",
+      "county": "City of Charlottetown",
       "state": "Prince Edward Island",
       "country": "Canada"
     },
@@ -105964,7 +105971,7 @@
     "lastChanged": 1789347053000,
     "address": {
       "city": "Charlottetown",
-      "county": "Queens County",
+      "county": "City of Charlottetown",
       "state": "Prince Edward Island",
       "country": "Canada"
     },
@@ -106017,7 +106024,7 @@
     "lastChanged": 1789279011000,
     "address": {
       "city": "Charlottetown",
-      "county": "Queens County",
+      "county": "City of Charlottetown",
       "state": "Prince Edward Island",
       "country": "Canada"
     },
@@ -130307,9 +130314,9 @@
     "lat": 47.615403,
     "lon": -122.1963856,
     "osmID": 9699890746,
-    "user": "PhilNi",
+    "user": "Midforty",
     "osmType": "node",
-    "lastChanged": 1651133085000,
+    "lastChanged": 1796679863000,
     "address": {
       "city": "Bellevue",
       "county": "King County",
@@ -130318,6 +130325,7 @@
     },
     "osmTags": {
       "camera:type": "dome",
+      "check_date": "2026-12-07",
       "contact:webcam": "https://trafficmap.bellevuewa.gov/",
       "man_made": "surveillance",
       "surveillance": "public",
@@ -231555,7 +231563,10 @@
       "surveillance:type": "camera",
       "surveillance:zone": "area"
     },
-    "url": "https://www.l.de/wir-fuer-leipzig/leipziger-leben/webcam/"
+    "url": "https://www.l.de/wir-fuer-leipzig/leipziger-leben/webcam/",
+    "lint": {
+      "unavailable": true
+    }
   },
   {
     "lat": 42.8222235,
@@ -237297,7 +237308,7 @@
     "address": {
       "city": "Mesnil-Saint-Père",
       "county": "Aube",
-      "state": "Grand Est",
+      "state": "Great East",
       "country": "France"
     },
     "osmTags": {
@@ -282696,6 +282707,7 @@
     "osmType": "node",
     "lastChanged": 1793136333000,
     "address": {
+      "city": "Santa Barbara",
       "county": "Santa Barbara County",
       "state": "California",
       "country": "United States of America"
@@ -292569,5 +292581,447 @@
     },
     "operator": "City of Ottawa",
     "url": "https://traffic.ottawa.ca/camera?id=377"
+  },
+  {
+    "lat": 45.4144505,
+    "lon": -75.718117,
+    "osmID": 14461046452,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796659006000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=232",
+      "man_made": "surveillance",
+      "name": "Kichi Zībī Mīkan & Vimy",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=232"
+  },
+  {
+    "lat": 45.3695835,
+    "lon": -75.7539443,
+    "osmID": 14461046453,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796659006000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=164",
+      "man_made": "surveillance",
+      "name": "Highway 417 (East) & Maitland",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=164"
+  },
+  {
+    "lat": 45.4379941,
+    "lon": -75.6559283,
+    "osmID": 14461046454,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796659006000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=275",
+      "man_made": "surveillance",
+      "name": "Montreal & Granville / Lafontaine",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=275"
+  },
+  {
+    "lat": 45.3858989,
+    "lon": -75.6815599,
+    "osmID": 14461046455,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796659006000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=386",
+      "man_made": "surveillance",
+      "name": "Riverside & Data Centre",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=386"
+  },
+  {
+    "lat": 45.3097105,
+    "lon": -75.7015446,
+    "osmID": 14461046456,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796659006000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=226",
+      "man_made": "surveillance",
+      "name": "Fallowfield & Prince of Wales",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=226"
+  },
+  {
+    "lat": 45.3623574,
+    "lon": -75.9420243,
+    "osmID": 14465407883,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796743661000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=412",
+      "man_made": "surveillance",
+      "name": "March & Invention",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=412"
+  },
+  {
+    "lat": 45.4516498,
+    "lon": -75.5823233,
+    "osmID": 14465407884,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796743661000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=265",
+      "man_made": "surveillance",
+      "name": "Highway 174 (East) at Montreal",
+      "surveillance:type": "camera"
+    },
+    "url": "https://traffic.ottawa.ca/camera?id=265"
+  },
+  {
+    "lat": 45.2831267,
+    "lon": -75.7543232,
+    "osmID": 14465407885,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796743661000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=233",
+      "man_made": "surveillance",
+      "name": "Greenbank & Foxfield / Malvern",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=233"
+  },
+  {
+    "lat": 45.4155609,
+    "lon": -75.706469,
+    "osmID": 14465407886,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796743661000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=369",
+      "man_made": "surveillance",
+      "name": "Laurier & Percy",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=369"
+  },
+  {
+    "lat": 45.3174106,
+    "lon": -75.6305725,
+    "osmID": 14465407887,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796743661000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=153",
+      "man_made": "surveillance",
+      "name": "Gilligan & Leitrim",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=153"
+  },
+  {
+    "lat": 45.4131285,
+    "lon": -75.6915263,
+    "osmID": 14465407888,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796743661000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=244",
+      "man_made": "surveillance",
+      "name": "Gladstone & O'Connor",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=244"
+  },
+  {
+    "lat": 45.2707509,
+    "lon": -75.7463124,
+    "osmID": 14465407889,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796743661000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=120",
+      "man_made": "surveillance",
+      "name": "Greenbank & Strandherd",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=120"
+  },
+  {
+    "lat": 45.4062312,
+    "lon": -75.6762195,
+    "osmID": 14465407890,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796743661000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=211",
+      "man_made": "surveillance",
+      "name": "Main & Clegg",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=211"
+  },
+  {
+    "lat": 45.3836766,
+    "lon": -75.6302456,
+    "osmID": 14465407891,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796743661000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=23",
+      "man_made": "surveillance",
+      "name": "Conroy & Walkley",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=23"
+  },
+  {
+    "lat": 45.4191075,
+    "lon": -75.7111751,
+    "osmID": 14465407892,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796743661000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=40",
+      "man_made": "surveillance",
+      "name": "Kichi Zībī Mīkan/Wellington & Portage Bridge",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=40"
+  },
+  {
+    "lat": 45.3664878,
+    "lon": -75.6608319,
+    "osmID": 14465407893,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1796743661000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=373",
+      "man_made": "surveillance",
+      "name": "Bank & Kitchener",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=373"
+  },
+  {
+    "lat": 46.6051118,
+    "lon": 7.9214546,
+    "osmID": 14465623512,
+    "user": "EST19",
+    "osmType": "node",
+    "lastChanged": 1796748707000,
+    "address": {
+      "city": "Matten bei Interlaken",
+      "county": "Interlaken-Oberhasli administrative district",
+      "state": "Bern",
+      "country": "Switzerland"
+    },
+    "osmTags": {
+      "addr:city": "Wengen BE",
+      "addr:country": "CH",
+      "addr:postcode": "3823",
+      "addr:street": "Dorfstrasse",
+      "club": "sport",
+      "contact:facebook": "https://www.facebook.com/DHOWengen/",
+      "contact:instagram": "https://www.instagram.com/downhillonlyski/",
+      "contact:twitter": "https://x.com/DHOWengen",
+      "contact:webcam": "https://downhillonly.com/dho-live-cameras-and-weather/",
+      "name": "Downhill Only Ski Club",
+      "operator": "The Downhill Only Club",
+      "phone": "+41338551375",
+      "sport": "skiing",
+      "website": "https://www.downhillonly.com/"
+    },
+    "operator": "The Downhill Only Club",
+    "url": "https://downhillonly.com/dho-live-cameras-and-weather/"
   }
 ]
