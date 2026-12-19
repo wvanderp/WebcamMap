@@ -17214,7 +17214,7 @@
     "osmType": "node",
     "lastChanged": 1790246368000,
     "address": {
-      "city": "Krakow",
+      "city": "Kraków",
       "state": "Lesser Poland Voivodeship",
       "country": "Poland"
     },
@@ -34426,13 +34426,13 @@
     "url": "https://webcams2.asfinag.at/webcamviewer/SingleScreenServlet?user=webcamstartseite&wcsid=A002_027,746_0_00111515"
   },
   {
-    "lat": 48.6014559,
-    "lon": 8.2005999,
+    "lat": 48.6014673,
+    "lon": 8.2006207,
     "direction": 190,
     "osmID": 6147119156,
-    "user": "jeroenrozema74",
+    "user": "Ethoz",
     "osmType": "node",
-    "lastChanged": 1648384386000,
+    "lastChanged": 1797487863000,
     "address": {
       "city": "Seebach",
       "county": "Ortenaukreis",
@@ -115174,9 +115174,9 @@
     "lon": 150.4517435,
     "direction": 150,
     "osmID": 9406709099,
-    "user": "radiotrefoil",
+    "user": "joelkoen_bot",
     "osmType": "node",
-    "lastChanged": 1641795170000,
+    "lastChanged": 1797512961000,
     "address": {
       "city": "Sydney",
       "state": "New South Wales",
@@ -115190,7 +115190,6 @@
       "man_made": "surveillance",
       "operator": "Transport for NSW",
       "operator:wikidata": "Q7834923",
-      "operator:wikipedia": "en:Transport for NSW",
       "surveillance": "traffic",
       "surveillance:type": "camera",
       "surveillance:zone": "traffic",
@@ -135950,7 +135949,7 @@
     "lat": 47.0209681,
     "lon": 8.7030053,
     "osmID": 10185577070,
-    "user": "stillhart",
+    "user": "aaa4049c4466a905c322b3cee206b925388cb44f1480087ce84b4959c968c1ef",
     "osmType": "node",
     "lastChanged": 1777207829000,
     "address": {
@@ -203705,7 +203704,6 @@
     "osmType": "node",
     "lastChanged": 1790166808000,
     "address": {
-      "city": "Općina Matulji",
       "county": "Primorje-Gorski Kotar County",
       "country": "Croatia"
     },
@@ -208612,7 +208610,7 @@
     "osmID": 12557753326,
     "user": "PinRPG",
     "osmType": "node",
-    "lastChanged": 1738710985000,
+    "lastChanged": 1797527452000,
     "address": {
       "city": "Ottawa",
       "state": "Ontario",
@@ -208623,11 +208621,13 @@
       "camera:type": "dome",
       "contact:webcam": "https://traffic.ottawa.ca/map/cameraWindow?id=197",
       "man_made": "surveillance",
+      "name": "Montreal & Ogilvie",
       "operator": "City of Ottawa",
       "operator:wikidata": "Q5123850",
       "surveillance": "public",
       "surveillance:type": "camera",
-      "surveillance:zone": "traffic"
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
     },
     "operator": "City of Ottawa",
     "url": "https://traffic.ottawa.ca/map/cameraWindow?id=197"
@@ -239969,7 +239969,10 @@
       "tunnel": "yes"
     },
     "operator": "Ayuntamiento de Madrid",
-    "url": "https://informo.madrid.es/cameras/Camara01332.jpg"
+    "url": "https://informo.madrid.es/cameras/Camara01332.jpg",
+    "lint": {
+      "unavailable": true
+    }
   },
   {
     "lat": 40.4073622,
@@ -273735,9 +273738,9 @@
     "lon": 150.9427315,
     "direction": 210,
     "osmID": 14047989704,
-    "user": "unwired-thyself-commuting",
+    "user": "joelkoen_bot",
     "osmType": "node",
-    "lastChanged": 1784955731000,
+    "lastChanged": 1797512961000,
     "address": {
       "city": "Sydney",
       "state": "New South Wales",
@@ -273750,7 +273753,6 @@
       "man_made": "surveillance",
       "operator": "Transport for NSW",
       "operator:wikidata": "Q7834923",
-      "operator:wikipedia": "en:Transport for NSW",
       "source:contact:webcam": "https://opendata.transport.nsw.gov.au/data/dataset/live-traffic-cameras",
       "surveillance": "public",
       "surveillance:type": "camera",
@@ -281305,6 +281307,7 @@
     },
     "url": "Q2C21",
     "lint": {
+      "unavailable": true,
       "invalidUrl": true
     }
   },
@@ -294972,5 +294975,211 @@
     },
     "operator": "City of Ottawa",
     "url": "https://traffic.ottawa.ca/camera?id=351"
+  },
+  {
+    "lat": 45.4079281,
+    "lon": -75.7240765,
+    "osmID": 14499417001,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1797527452000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=242",
+      "man_made": "surveillance",
+      "name": "Bayview & Scott",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=242"
+  },
+  {
+    "lat": 45.4046009,
+    "lon": -75.6803471,
+    "osmID": 14499417002,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1797527452000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=241",
+      "man_made": "surveillance",
+      "name": "Clegg & Colonel By",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=241"
+  },
+  {
+    "lat": 45.2339237,
+    "lon": -75.6756903,
+    "osmID": 14499417003,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1797527452000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=136",
+      "man_made": "surveillance",
+      "name": "Bridge/Mitch Owens & River",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=136"
+  },
+  {
+    "lat": 45.2705492,
+    "lon": -75.7050032,
+    "osmID": 14502675206,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1797631711000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=159",
+      "man_made": "surveillance",
+      "name": "Prince of Wales & Strandherd",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=159"
+  },
+  {
+    "lat": 45.3941515,
+    "lon": -75.6834926,
+    "osmID": 14502675207,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1797631711000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=223",
+      "man_made": "surveillance",
+      "name": "Bank & Sunnyside",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=223"
+  },
+  {
+    "lat": 45.3976445,
+    "lon": -75.7273535,
+    "osmID": 14502675208,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1797631711000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=128",
+      "man_made": "surveillance",
+      "name": "Highway 417 (West) & Parkdale",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=128"
+  },
+  {
+    "lat": 45.2936336,
+    "lon": -75.8954496,
+    "osmID": 14502675209,
+    "user": "PinRPG",
+    "osmType": "node",
+    "lastChanged": 1797631711000,
+    "address": {
+      "city": "Ottawa",
+      "state": "Ontario",
+      "country": "Canada"
+    },
+    "osmTags": {
+      "contact:webcam": "https://traffic.ottawa.ca/camera?id=32",
+      "man_made": "surveillance",
+      "name": "Hazeldean & Terry Fox",
+      "operator": "City of Ottawa",
+      "operator:wikidata": "Q5123850",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic",
+      "website": "https://traffic.ottawa.ca/en/traffic-map-data-lists-and-resources/traffic-camera-locations"
+    },
+    "operator": "City of Ottawa",
+    "url": "https://traffic.ottawa.ca/camera?id=32"
+  },
+  {
+    "lat": 45.5510861,
+    "lon": 6.7631676,
+    "osmID": 14502718401,
+    "user": "Enzo3094",
+    "osmType": "node",
+    "lastChanged": 1797632863000,
+    "address": {
+      "city": "Peisey-Nancroix",
+      "county": "Savoy",
+      "state": "Auvergne-Rhône-Alpes",
+      "country": "France"
+    },
+    "osmTags": {
+      "camera:mount": "roof",
+      "camera:type": "panning",
+      "contact:webcam": "https://app.webcam-hd.com/lesarcs/vanoise-express",
+      "man_made": "surveillance",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "town"
+    },
+    "url": "https://app.webcam-hd.com/lesarcs/vanoise-express"
   }
 ]
