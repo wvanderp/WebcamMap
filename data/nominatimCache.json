@@ -33440,7 +33440,7 @@
     "expires": 1801383791
   },
   "32.5868578,-88.1859117": {
-    "place_id": 383121171,
+    "place_id": 382892781,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
     "osm_type": "way",
     "osm_id": 8828274,
@@ -33471,7 +33471,7 @@
       "-88.1859670",
       "-88.1858670"
     ],
-    "expires": 1797752448
+    "expires": 1801529715
   },
   "32.6030644,-85.4872006": {
     "place_id": 343630454,
@@ -104003,6 +104003,49 @@
     ],
     "expires": 1798976916
   },
+  "40.4252682,-3.6839267": {
+    "place_id": 293559468,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 2620304893,
+    "lat": "40.4252809",
+    "lon": "-3.6839085",
+    "class": "amenity",
+    "type": "post_box",
+    "place_rank": 30,
+    "importance": 0.00008580834668493199,
+    "addresstype": "amenity",
+    "name": "Correos",
+    "display_name": "Correos, Calle de Goya, Recoletos, Salamanca, Madrid, Community of Madrid, 28001, Spain",
+    "address": {
+      "amenity": "Correos",
+      "road": "Calle de Goya",
+      "quarter": "Recoletos",
+      "suburb": "Salamanca",
+      "city": "Madrid",
+      "province": "Community of Madrid",
+      "ISO3166-2-lvl6": "ES-M",
+      "state": "Community of Madrid",
+      "ISO3166-2-lvl4": "ES-MD",
+      "postcode": "28001",
+      "country": "Spain",
+      "country_code": "es"
+    },
+    "extratags": {
+      "operator": "Correos",
+      "brand:wikidata": "Q776605",
+      "brand:wikipedia": "es:Correos (España)",
+      "operator:wikidata": "Q776605",
+      "operator:wikipedia": "es:Correos (España)"
+    },
+    "boundingbox": [
+      "40.4252309",
+      "40.4253309",
+      "-3.6839585",
+      "-3.6838585"
+    ],
+    "expires": 1801466123
+  },
   "40.4256527,-3.6905248": {
     "place_id": 293610720,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
@@ -139036,52 +139079,6 @@
       "-71.5662490"
     ],
     "expires": 1799248040
-  },
-  "42.2879393,-71.0234036": {
-    "place_id": 361324406,
-    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
-    "osm_type": "way",
-    "osm_id": 501100204,
-    "lat": "42.2878830",
-    "lon": "-71.0232894",
-    "class": "highway",
-    "type": "tertiary",
-    "place_rank": 26,
-    "importance": 0.05339570382238495,
-    "addresstype": "tertiary",
-    "name": "East Squantum Street",
-    "display_name": "East Squantum Street, North Quincy, Quincy, Norfolk County, Massachusetts, 02171, United States",
-    "address": {
-      "road": "East Squantum Street",
-      "suburb": "North Quincy",
-      "city": "Quincy",
-      "county": "Norfolk County",
-      "state": "Massachusetts",
-      "ISO3166-2-lvl4": "US-MA",
-      "postcode": "02171",
-      "country": "United States",
-      "country_code": "us"
-    },
-    "extratags": {
-      "lanes": "4",
-      "width": "15.2",
-      "surface": "asphalt",
-      "maxspeed": "30 mph",
-      "condition": "good",
-      "parking:both": "no",
-      "lanes:forward": "1",
-      "sidewalk:both": "separate",
-      "lanes:backward": "3",
-      "massgis:way_id": "155559",
-      "turn:lanes:backward": "left|through|right"
-    },
-    "boundingbox": [
-      "42.2878456",
-      "42.2879499",
-      "-71.0233078",
-      "-71.0232564"
-    ],
-    "expires": 1797802335
   },
   "42.2898539,-83.0595299": {
     "place_id": 370349609,
@@ -190427,7 +190424,7 @@
     "expires": 1800860934
   },
   "45.2751238,-75.74907": {
-    "place_id": 366797352,
+    "place_id": 368373644,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
     "osm_type": "way",
     "osm_id": 68608948,
@@ -190467,7 +190464,7 @@
       "-75.7487910",
       "-75.7481350"
     ],
-    "expires": 1797754504
+    "expires": 1801545067
   },
   "45.2751534,-122.9995824": {
     "place_id": 326502440,
@@ -192725,7 +192722,7 @@
     "expires": 1799812910
   },
   "45.313662,-75.7994937": {
-    "place_id": 369081271,
+    "place_id": 367653950,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
     "osm_type": "way",
     "osm_id": 458086331,
@@ -192751,11 +192748,14 @@
       "country_code": "ca"
     },
     "extratags": {
+      "hgv": "designated",
       "lcn": "yes",
+      "lit": "yes",
       "lanes": "3",
       "surface": "asphalt",
       "maxspeed": "60",
       "sidewalk": "no",
+      "cycleway:both": "shoulder",
       "lanes:forward": "2",
       "lanes:backward": "1",
       "turn:lanes:forward": "left|"
@@ -192766,7 +192766,7 @@
       "-75.7995502",
       "-75.7993480"
     ],
-    "expires": 1797821797
+    "expires": 1801382849
   },
   "45.3139242,-75.5900804": {
     "place_id": 366548355,
@@ -196104,7 +196104,7 @@
     "expires": 1799303338
   },
   "45.348707,-75.7694413": {
-    "place_id": 365316196,
+    "place_id": 366970830,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
     "osm_type": "way",
     "osm_id": 303078490,
@@ -196129,6 +196129,7 @@
       "country_code": "ca"
     },
     "extratags": {
+      "hgv": "designated",
       "lit": "yes",
       "lanes": "3",
       "oneway": "yes",
@@ -196144,7 +196145,7 @@
       "-75.7734976",
       "-75.7693636"
     ],
-    "expires": 1797800044
+    "expires": 1801538084
   },
   "45.3490783,-75.790141": {
     "place_id": 366389209,
@@ -203164,7 +203165,7 @@
     "expires": 1800580894
   },
   "45.4094161,-75.7397119": {
-    "place_id": 367490638,
+    "place_id": 364132841,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
     "osm_type": "way",
     "osm_id": 273500850,
@@ -203209,7 +203210,7 @@
       "-75.7402082",
       "-75.7356590"
     ],
-    "expires": 1797747114
+    "expires": 1801501866
   },
   "45.409471,-75.6919308": {
     "place_id": 366337279,
@@ -206578,7 +206579,7 @@
     "expires": 1800227599
   },
   "45.4218144,-75.7020983": {
-    "place_id": 366963107,
+    "place_id": 366526424,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
     "osm_type": "way",
     "osm_id": 68588514,
@@ -206620,7 +206621,7 @@
       "-75.7034416",
       "-75.7024014"
     ],
-    "expires": 1797770575
+    "expires": 1801428103
   },
   "45.4221874,-75.6969493": {
     "place_id": 366553974,
@@ -206844,7 +206845,7 @@
     "expires": 1798647340
   },
   "45.4235937,-75.6979194": {
-    "place_id": 364127935,
+    "place_id": 368115263,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
     "osm_type": "node",
     "osm_id": 692149502,
@@ -206888,7 +206889,7 @@
       "-75.6979502",
       "-75.6978502"
     ],
-    "expires": 1797780395
+    "expires": 1801513819
   },
   "45.4237136,-75.6204411": {
     "place_id": 367519662,
@@ -208463,7 +208464,7 @@
     "expires": 1798361335
   },
   "45.4330918,-75.6701231": {
-    "place_id": 364104698,
+    "place_id": 367940333,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
     "osm_type": "way",
     "osm_id": 585807929,
@@ -208505,7 +208506,7 @@
       "-75.6711727",
       "-75.6701276"
     ],
-    "expires": 1797800423
+    "expires": 1801507485
   },
   "45.4333934,-75.5217528": {
     "place_id": 366453748,
@@ -263863,7 +263864,7 @@
     "expires": 1798924591
   },
   "47.3120448,11.3837492": {
-    "place_id": 71188529,
+    "place_id": 70592392,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
     "osm_type": "node",
     "osm_id": 1169897862,
@@ -263901,7 +263902,7 @@
       "11.3835950",
       "11.3836950"
     ],
-    "expires": 1797781045
+    "expires": 1801389492
   },
   "47.3128023,9.8945255": {
     "place_id": 73287471,
@@ -328270,7 +328271,7 @@
     "expires": 1798696833
   },
   "48.6327204,-1.9991331": {
-    "place_id": 285266137,
+    "place_id": 284286677,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
     "osm_type": "node",
     "osm_id": 11116984765,
@@ -328312,7 +328313,7 @@
       "-1.9991921",
       "-1.9990921"
     ],
-    "expires": 1797779065
+    "expires": 1801463811
   },
   "48.6344729,10.217526": {
     "place_id": 127848465,
@@ -367362,7 +367363,7 @@
     "expires": 1798984877
   },
   "51.7569516,6.3956681": {
-    "place_id": 112978523,
+    "place_id": 113393573,
     "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
     "osm_type": "node",
     "osm_id": 11150561515,
@@ -367398,7 +367399,7 @@
       "6.3955969",
       "6.3956969"
     ],
-    "expires": 1797771719
+    "expires": 1801409293
   },
   "51.7587103,6.9991524": {
     "place_id": 113487741,
