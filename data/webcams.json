@@ -55394,7 +55394,10 @@
       "website": "https://informo.madrid.es/"
     },
     "operator": "Ayuntamiento de Madrid",
-    "url": "https://informo.madrid.es/cameras/Camara19302.jpg"
+    "url": "https://informo.madrid.es/cameras/Camara19302.jpg",
+    "lint": {
+      "unavailable": true
+    }
   },
   {
     "lat": 40.3991718,
@@ -65995,7 +65998,10 @@
       "surveillance:type": "camera"
     },
     "operator": "City of Adelaide",
-    "url": "https://explore.cityofadelaide.com.au/webcams/town-hall-south/"
+    "url": "https://explore.cityofadelaide.com.au/webcams/town-hall-south/",
+    "lint": {
+      "unavailable": true
+    }
   },
   {
     "lat": -34.9260361,
@@ -73187,9 +73193,9 @@
     "lat": 52.9883881,
     "lon": -1.149345,
     "osmID": 8420866780,
-    "user": "Binky Bunny",
+    "user": "mrkh",
     "osmType": "node",
-    "lastChanged": 1632395921000,
+    "lastChanged": 1797947149000,
     "address": {
       "city": "Nottingham",
       "state": "England",
@@ -73198,6 +73204,7 @@
     "osmTags": {
       "camera:mount": "pole",
       "camera:type": "dome",
+      "check_date": "2026-12-22",
       "contact:webcam": "http://data.nottinghamtravelwise.org.uk/images98.jpg",
       "man_made": "surveillance",
       "surveillance": "public",
@@ -76869,9 +76876,9 @@
     "lat": 54.7781684,
     "lon": -1.5793397,
     "osmID": 8551120227,
-    "user": "Dogman15",
+    "user": "nickjohnston",
     "osmType": "node",
-    "lastChanged": 1751763605000,
+    "lastChanged": 1798036238000,
     "address": {
       "city": "Durham",
       "county": "County Durham",
@@ -76883,7 +76890,7 @@
       "camera:type": "fixed",
       "contact:webcam": "https://dcc.ussgroup.co.uk/i_dutmc_37.html",
       "man_made": "surveillance",
-      "name": "Milburngate roundabout",
+      "name": "Milburngate Roundabout",
       "operator": "Durham County Council",
       "operator:wikidata": "Q5316492",
       "surveillance": "public",
@@ -136442,28 +136449,6 @@
     "lint": {
       "duplicate": true
     }
-  },
-  {
-    "lat": -36.770459,
-    "lon": 174.7657458,
-    "direction": 185,
-    "osmID": 10252362622,
-    "user": "❤️‍🔥_import",
-    "osmType": "node",
-    "lastChanged": 1670731373000,
-    "address": {
-      "city": "Devonport-Takapuna",
-      "state": "Auckland",
-      "country": "New Zealand"
-    },
-    "osmTags": {
-      "camera:direction": "185",
-      "contact:webcam": "https://live.timescapes.co.nz/shared/rO8jUfvnMg41?camera=20606c63-238d-48cc-9b64-a676b1fec434",
-      "man_made": "surveillance",
-      "name": "Omana Apartments",
-      "surveillance:type": "camera"
-    },
-    "url": "https://live.timescapes.co.nz/shared/rO8jUfvnMg41?camera=20606c63-238d-48cc-9b64-a676b1fec434"
   },
   {
     "lat": 39.6710575,
@@ -207298,7 +207283,10 @@
       "man_made": "surveillance",
       "surveillance:type": "camera"
     },
-    "url": "https://ambientweather.net/dashboard/dbc0186487bbfe7d8141b2ed863e4b2b?show=webcam"
+    "url": "https://ambientweather.net/dashboard/dbc0186487bbfe7d8141b2ed863e4b2b?show=webcam",
+    "lint": {
+      "unavailable": true
+    }
   },
   {
     "lat": 52.5166836,
@@ -228348,9 +228336,9 @@
     "lat": 45.0428654,
     "lon": 0.9818157,
     "osmID": 12822716224,
-    "user": "fabric",
+    "user": "benoitdd",
     "osmType": "node",
-    "lastChanged": 1787395186000,
+    "lastChanged": 1797955626000,
     "address": {
       "city": "Rouffignac-Saint-Cernin-de-Reilhac",
       "county": "Dordogne",
@@ -228362,7 +228350,7 @@
       "brand": "Mondial Relay",
       "brand:wikidata": "Q3320547",
       "colour": "Blanc et Rose",
-      "name": "Locker 24/7 Carrefour/ Bricojem Rouffignac saint cernin",
+      "name": "Locker 24/7 Carrefour/ Bricojem Rouffignac Saint Cernin",
       "opening_hours": "24/7",
       "parcel_mail_in": "no",
       "parcel_pickup": "yes",
@@ -284709,6 +284697,56 @@
     "url": "https://511.nebraska.gov/@-95.88185,41.06774,16?show=normalCameras#camera/771/1907269632"
   },
   {
+    "lat": 41.070196,
+    "lon": -95.8832021,
+    "direction": 105,
+    "osmID": 14354696716,
+    "user": "SarahC65",
+    "osmType": "node",
+    "lastChanged": 1798048185000,
+    "address": {
+      "county": "Mills County",
+      "state": "Iowa",
+      "country": "United States of America"
+    },
+    "osmTags": {
+      "camera:direction": "105",
+      "camera:mount": "pole",
+      "camera:type": "fixed",
+      "contact:webcam": "https://511ia.org/@-95.88814,41.06226,15?show=normalCameras#camera/59677012/4168053232",
+      "man_made": "surveillance",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic"
+    },
+    "url": "https://511ia.org/@-95.88814,41.06226,15?show=normalCameras#camera/59677012/4168053232"
+  },
+  {
+    "lat": 41.0649366,
+    "lon": -95.8733677,
+    "direction": 330,
+    "osmID": 14354696717,
+    "user": "SarahC65",
+    "osmType": "node",
+    "lastChanged": 1798048306000,
+    "address": {
+      "county": "Sarpy County",
+      "state": "Nebraska",
+      "country": "United States of America"
+    },
+    "osmTags": {
+      "camera:direction": "330",
+      "camera:mount": "pole",
+      "camera:type": "fixed",
+      "contact:webcam": "https://511ia.org/@-95.88814,41.06226,15?show=normalCameras#camera/59677411/435284907",
+      "man_made": "surveillance",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic"
+    },
+    "url": "https://511ia.org/@-95.88814,41.06226,15?show=normalCameras#camera/59677411/435284907"
+  },
+  {
     "lat": 41.0447121,
     "lon": -95.820853,
     "direction": 350,
@@ -295413,5 +295451,31 @@
     },
     "operator": "City of Ottawa",
     "url": "https://traffic.ottawa.ca/camera?id=75"
+  },
+  {
+    "lat": 46.077031,
+    "lon": 8.694317,
+    "direction": 45,
+    "osmID": 14511554419,
+    "user": "lakeviewcannobio",
+    "osmType": "node",
+    "lastChanged": 1797926005000,
+    "address": {
+      "city": "Sant'Agata",
+      "county": "Verbano-Cusio-Ossola",
+      "state": "Piedmont",
+      "country": "Italy"
+    },
+    "osmTags": {
+      "camera:direction": "45",
+      "camera:type": "fixed",
+      "contact:webcam": "https://lakeview.eu/cannobio-webcam/",
+      "man_made": "surveillance",
+      "operator": "Lakeview Cannobio Camping & Resort",
+      "surveillance": "outdoor",
+      "surveillance:type": "camera"
+    },
+    "operator": "Lakeview Cannobio Camping & Resort",
+    "url": "https://lakeview.eu/cannobio-webcam/"
   }
 ]
