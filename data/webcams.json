@@ -20096,13 +20096,13 @@
     }
   },
   {
-    "lat": 47.3596118,
-    "lon": 19.1965308,
+    "lat": 47.359631,
+    "lon": 19.1965118,
     "direction": 150,
     "osmID": 3848913415,
-    "user": "Baloo79",
+    "user": "dcf77",
     "osmType": "node",
-    "lastChanged": 1740915768000,
+    "lastChanged": 1798102648000,
     "address": {
       "city": "Gyál",
       "county": "Pest",
@@ -133337,7 +133337,10 @@
       "surveillance:type": "camera",
       "surveillance:zone": "traffic"
     },
-    "url": "https://ristmikud.tallinn.ee/last/cam032.jpg"
+    "url": "https://ristmikud.tallinn.ee/last/cam032.jpg",
+    "lint": {
+      "unavailable": true
+    }
   },
   {
     "lat": 59.433893,
@@ -141488,10 +141491,7 @@
       "surveillance:type": "camera",
       "surveillance:zone": "public"
     },
-    "url": "https://cameras.santoandre.sp.gov.br/coi02/ID_065",
-    "lint": {
-      "unavailable": true
-    }
+    "url": "https://cameras.santoandre.sp.gov.br/coi02/ID_065"
   },
   {
     "lat": 47.6247405,
@@ -211547,13 +211547,13 @@
     "url": "https://udottraffic.utah.gov/map/Cctv/8804"
   },
   {
-    "lat": 47.3595965,
-    "lon": 19.1964898,
+    "lat": 47.3596177,
+    "lon": 19.1964754,
     "direction": 335,
     "osmID": 12630105464,
-    "user": "Baloo79",
+    "user": "dcf77",
     "osmType": "node",
-    "lastChanged": 1740915768000,
+    "lastChanged": 1798102648000,
     "address": {
       "city": "Gyál",
       "county": "Pest",
@@ -295477,5 +295477,83 @@
     },
     "operator": "Lakeview Cannobio Camping & Resort",
     "url": "https://lakeview.eu/cannobio-webcam/"
+  },
+  {
+    "lat": 46.4562112,
+    "lon": 16.9877544,
+    "osmID": 14519766720,
+    "user": "uno20001",
+    "osmType": "node",
+    "lastChanged": 1798161425000,
+    "address": {
+      "city": "Nagykanizsa",
+      "county": "Zala",
+      "state": "Transdanubia",
+      "country": "Hungary"
+    },
+    "osmTags": {
+      "camera:direction": "NNE-SSE",
+      "camera:type": "panning",
+      "contact:webcam": "https://g0.ipcamlive.com/player/player.php?alias=nkerzsebetter",
+      "man_made": "surveillance",
+      "name": "ERZSÉBET TÉR - FORGÓ - KELETI IRÁNY",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "town",
+      "website": "https://nagykanizsa.hu/varos/webkamera"
+    },
+    "url": "https://g0.ipcamlive.com/player/player.php?alias=nkerzsebetter"
+  },
+  {
+    "lat": 46.4550694,
+    "lon": 16.9886827,
+    "osmID": 14519766721,
+    "user": "uno20001",
+    "osmType": "node",
+    "lastChanged": 1798161425000,
+    "address": {
+      "city": "Nagykanizsa",
+      "county": "Zala",
+      "state": "Transdanubia",
+      "country": "Hungary"
+    },
+    "osmTags": {
+      "camera:direction": "N",
+      "camera:type": "fixed",
+      "contact:webcam": "https://g0.ipcamlive.com/player/player.php?alias=nkvasemberhaz",
+      "man_made": "surveillance",
+      "name": "ERZSÉBET TÉR - ÉSZAKI IRÁNY",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "town",
+      "website": "https://nagykanizsa.hu/varos/webkamera"
+    },
+    "url": "https://g0.ipcamlive.com/player/player.php?alias=nkvasemberhaz"
+  },
+  {
+    "lat": 46.4552316,
+    "lon": 16.9991729,
+    "osmID": 14519766722,
+    "user": "uno20001",
+    "osmType": "node",
+    "lastChanged": 1798161425000,
+    "address": {
+      "city": "Nagykanizsa",
+      "county": "Zala",
+      "state": "Transdanubia",
+      "country": "Hungary"
+    },
+    "osmTags": {
+      "camera:direction": "W",
+      "camera:type": "fixed",
+      "contact:webcam": "https://g0.ipcamlive.com/player/player.php?alias=nkplatan4",
+      "man_made": "surveillance",
+      "name": "PANORÁMA - ÉGKÉP - NYUGATI IRÁNY",
+      "surveillance": "public",
+      "surveillance:type": "camera",
+      "surveillance:zone": "town",
+      "website": "https://nagykanizsa.hu/varos/webkamera"
+    },
+    "url": "https://g0.ipcamlive.com/player/player.php?alias=nkplatan4"
   }
 ]
