@@ -91114,10 +91114,7 @@
       "surveillance:type": "camera",
       "surveillance:zone": "traffic"
     },
-    "url": "https://trafficnz.info/camera/174.jpg",
-    "lint": {
-      "unavailable": true
-    }
+    "url": "https://trafficnz.info/camera/174.jpg"
   },
   {
     "lat": -36.778,
@@ -129868,9 +129865,9 @@
     "lat": 47.6175742,
     "lon": -122.1935367,
     "osmID": 9699890724,
-    "user": "PhilNi",
+    "user": "nereyejp",
     "osmType": "node",
-    "lastChanged": 1651133085000,
+    "lastChanged": 1798311972000,
     "address": {
       "city": "Bellevue",
       "county": "King County",
@@ -129879,6 +129876,7 @@
     },
     "osmTags": {
       "camera:type": "dome",
+      "check_date": "2026-12-26",
       "contact:webcam": "https://trafficmap.bellevuewa.gov/",
       "man_made": "surveillance",
       "surveillance": "public",
@@ -206690,6 +206688,7 @@
     "operator": "Alaska Department of Transportation and Public Facilities",
     "url": "https://511.alaska.gov/map/Cctv/ia1m5zjsqkj--1",
     "lint": {
+      "unavailable": true,
       "duplicate": true
     }
   },
@@ -242795,7 +242794,10 @@
       "surveillance:type": "camera",
       "surveillance:zone": "traffic"
     },
-    "url": "https://ctroads.org/map/Cctv/318?t=1763472300"
+    "url": "https://ctroads.org/map/Cctv/318?t=1763472300",
+    "lint": {
+      "unavailable": true
+    }
   },
   {
     "lat": 41.7627563,
@@ -282043,7 +282045,7 @@
     "osmID": 14265472084,
     "user": "Nater Kane",
     "osmType": "node",
-    "lastChanged": 1791485927000,
+    "lastChanged": 1798262179000,
     "address": {
       "city": "Columbia",
       "county": "Howard County",
@@ -282059,7 +282061,7 @@
       "start_date": "2023-08-30",
       "surveillance": "public",
       "surveillance:type": "camera",
-      "surveillance:zone": "public"
+      "surveillance:zone": "public;town"
     },
     "url": "https://www.earthcam.com/usa/maryland/columbia/"
   },
@@ -286902,8 +286904,8 @@
     "osmType": "node",
     "lastChanged": 1794507251000,
     "address": {
-      "city": "Ottawa",
-      "state": "Ontario",
+      "city": "Gatineau",
+      "state": "Quebec",
       "country": "Canada"
     },
     "osmTags": {
@@ -295599,10 +295601,11 @@
   {
     "lat": 50.9051266,
     "lon": 15.3372358,
+    "direction": 198,
     "osmID": 14520286943,
     "user": "taxi301",
     "osmType": "node",
-    "lastChanged": 1798192728000,
+    "lastChanged": 1798275138000,
     "address": {
       "city": "Świeradów-Zdrój",
       "county": "Lubań County",
@@ -295613,6 +295616,7 @@
       "camera:mount": "street_lamp",
       "camera:type": "panning",
       "contact:webcam": "https://imageserver.webcamera.pl/umiesc/hotel-buczynski-swieradow\" width=\"800\" height=\"450\" border=\"0\" frameborder=\"0\" scrolling=\"no\"></iframe>",
+      "direction": "198",
       "man_made": "surveillance",
       "surveillance": "public",
       "surveillance:type": "webcam",
