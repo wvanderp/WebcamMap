@@ -942,7 +942,8 @@
     "operator": "Stadtwerke Baden-Baden",
     "url": "https://www.youtube.com/watch?v=RqLv2bZFYEM",
     "lint": {
-      "youtube": true
+      "youtube": true,
+      "unavailable": true
     }
   },
   {
@@ -130313,9 +130314,9 @@
     "lat": 47.6120319,
     "lon": -122.2017407,
     "osmID": 9699890741,
-    "user": "PhilNi",
+    "user": "brennan724",
     "osmType": "node",
-    "lastChanged": 1651133085000,
+    "lastChanged": 1798417880000,
     "address": {
       "city": "Bellevue",
       "county": "King County",
@@ -130324,6 +130325,7 @@
     },
     "osmTags": {
       "camera:type": "dome",
+      "check_date": "2026-12-27",
       "contact:webcam": "https://trafficmap.bellevuewa.gov/",
       "man_made": "surveillance",
       "surveillance": "public",
@@ -295623,5 +295625,34 @@
       "surveillance:zone": "area"
     },
     "url": "https://imageserver.webcamera.pl/umiesc/hotel-buczynski-swieradow\" width=\"800\" height=\"450\" border=\"0\" frameborder=\"0\" scrolling=\"no\"></iframe>"
+  },
+  {
+    "lat": 13.1183824,
+    "lon": 79.1080967,
+    "direction": 360,
+    "osmID": 14524840201,
+    "user": "ChandraSekhar_Kilari",
+    "osmType": "node",
+    "lastChanged": 1798354842000,
+    "address": {
+      "city": "Chukkavaripalle",
+      "county": "Gudipala",
+      "state": "Andhra Pradesh",
+      "country": "India"
+    },
+    "osmTags": {
+      "camera:direction": "360",
+      "camera:mount": "pole",
+      "camera:type": "panning",
+      "contact:webcam": "www.nhai.com",
+      "man_made": "surveillance",
+      "surveillance": "traffic",
+      "surveillance:type": "camera",
+      "surveillance:zone": "traffic"
+    },
+    "url": "www.nhai.com",
+    "lint": {
+      "invalidUrl": true
+    }
   }
 ]
